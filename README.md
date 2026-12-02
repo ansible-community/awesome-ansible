@@ -129,6 +129,7 @@ For more information about communication, see the [Ansible communication guide](
 - [YAML Validator](https://yamlvalidator.dev), [(chrome extension)](https://chromewebstore.google.com/detail/yaml-validator/gjgbohnlhijomhfiflapnlnmcpckgigg) - Online YAML validator and formatter with Ansible JSON Schema validation. The Chrome extension also adds YAML code folding on GitHub.
 - [Netforge.ai](https://netforge.ai) - Network design tool that turns a topology drawing into a ready-to-run Ansible project: inventory grouped by platform, per-device host_vars, per-platform group_vars and a playbook per platform.
 - [Tangsible](https://github.com/claude42/tangsible) - An interactive workbench for Ansible to run and debug playbooks, inspect variables and their origins, render Jinja2 templates, manage vaulted variables, build execution environments - and more.
+- [EnvMap](https://github.com/ammar-hassoun/envmap) - Self-hosted DevOps control plane that keeps versioned playbooks and host groups, runs ansible-playbook in check mode or for real on a schedule or by hand, and keeps every run's command and full output.
 
 ## Blog posts and opinions
 
