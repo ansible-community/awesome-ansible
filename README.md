@@ -131,6 +131,7 @@ For more information about communication, see the [Ansible communication guide](
 - [Netforge.ai](https://netforge.ai) - Network design tool that turns a topology drawing into a ready-to-run Ansible project: inventory grouped by platform, per-device host_vars, per-platform group_vars and a playbook per platform.
 - [Tangsible](https://github.com/claude42/tangsible) - An interactive workbench for Ansible to run and debug playbooks, inspect variables and their origins, render Jinja2 templates, manage vaulted variables, build execution environments - and more.
 - [EnvMap](https://github.com/ammar-hassoun/envmap) - Self-hosted DevOps control plane that keeps versioned playbooks and host groups, runs ansible-playbook in check mode or for real on a schedule or by hand, and keeps every run's command and full output.
+- [Autotouch Ansible Collection](https://github.com/Autotouch-AI/ansible-collection-autotouch) - Official Ansible Galaxy collection (`nicolonic.outbound`) for managing B2B leads, companies, and outreach via the Autotouch AI REST API.
 
 ## Blog posts and opinions
 
