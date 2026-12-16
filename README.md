@@ -163,6 +163,7 @@ For more information about communication, see the [Ansible communication guide](
 - [Vim](https://www.vim.org/) - An open-source, free command-line text editor. Useful Vim plugins include:
   - [Ansible vim](https://github.com/pearofducks/ansible-vim) - A vim syntax plugin for Ansible 2.x, it supports YAML playbooks, Jinja2 templates, and Ansible's hosts files.
   - [Ansible vim and neovim plugin](https://www.npmjs.com/package/@yaegassy/coc-ansible) - A vim plugin (lsp client) for Ansible, it supports autocompletion, syntax highlighting, hover, diagnostics, and goto support.
+  - [Ansible-vault.vim](https://github.com/chmduquesne/ansible_vault.vim) - A vim plugin to transparently edit vault files.
 - [Emacs](https://www.gnu.org/software/emacs/) - A free, open-source text editor and IDE that supports auto-indentation, syntax highlighting and a built in terminal shell (among other things):
   - [lsp-mode](https://emacs-lsp.github.io/lsp-mode/page/lsp-ansible/) - Ansible Language Server Protocol support for Emacs: provides syntax highlighting, auto-completion and diagnostics.
   - [yaml-mode](https://github.com/yoshiki/yaml-mode) - YAML highlighting and syntax checking.
