@@ -64,6 +64,7 @@ For more information about communication, see the [Ansible communication guide](
 - [Ansible Tutorials for Beginners and Advanced](https://ansible.puzzle.ch/) - Workshop on multiple topics with different levels of difficulty.
 - [Ansible For DevOps](https://github.com/geerlingguy/ansible-for-devops) - This repository contains Ansible examples developed to support different sections of `Ansible for DevOps` by Jeff Geerling, which is listed in the following section of books about Ansible.
 - [Ansible Tutorial by Compute Central](https://computecentral.in/ansible/) - A practical, example-driven Ansible guide covering fundamentals, playbooks, roles, collections, custom module and collection development, production practices, troubleshooting, and interview preparation.
+- [Ansible Deep Dive by IT Playbook](https://itplaybook.org/courses/ansible-deep-dive/index.html) - A text course with audio narration from the first ad-hoc command to roles, Vault, testing and running a fleet from CI; chapter 1 is free without an account, the rest needs a membership.
 
 ## Books
 
