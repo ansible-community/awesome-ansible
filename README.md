@@ -131,6 +131,7 @@ For more information about communication, see the [Ansible communication guide](
 - [Netforge.ai](https://netforge.ai) - Network design tool that turns a topology drawing into a ready-to-run Ansible project: inventory grouped by platform, per-device host_vars, per-platform group_vars and a playbook per platform.
 - [Tangsible](https://github.com/claude42/tangsible) - An interactive workbench for Ansible to run and debug playbooks, inspect variables and their origins, render Jinja2 templates, manage vaulted variables, build execution environments - and more.
 - [EnvMap](https://github.com/ammar-hassoun/envmap) - Self-hosted DevOps control plane that keeps versioned playbooks and host groups, runs ansible-playbook in check mode or for real on a schedule or by hand, and keeps every run's command and full output.
+- [Conn3x Ansible converter](https://docs.conn3x.org/reference/cli/convert-ansible) - `conn3x convert ansible` turns playbooks and roles into circuits for Conn3x, an OpenTofu fork with configuration management, and lists each task it can't translate with the reason.
 
 ## Blog posts and opinions
 
